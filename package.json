@@ -1,0 +1,20 @@
+{
+  "name": "wtf",
+  "version": "1.0.0",
+  "main": "index.js",
+
+  "scripts": {
+    "test": "mocha \"api/tests/**/*.js\" --timeout 20000 --require dotenv/config"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "chai": "^5.2.1",
+    "dotenv": "^17.2.1",
+    "mocha": "^11.7.1"
+  }
+}
